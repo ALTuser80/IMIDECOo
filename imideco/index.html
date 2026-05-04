@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>IMIDECO — Architecte d'intérieur à Casablanca</title>
+<meta name="description" content="IMIDECO, agence d'architecture d'intérieur à Casablanca. Conseil personnalisé, produits de qualité et équipe professionnelle." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a href="#hero" class="brand" id="brand"></a>
+    <nav class="main-nav" id="mainNav">
+      <a href="#about">L'agence</a>
+      <a href="#services">Services</a>
+      <a href="#reviews">Avis</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="btn btn-mini">Devis gratuit</a>
+    <button class="burger" id="burger" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<main>
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="container hero-content">
+      <span class="eyebrow" id="heroCategory"></span>
+      <h1 id="heroTitle"></h1>
+      <p id="heroSubtitle"></p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-primary" id="heroCta"></a>
+        <a href="#services" class="btn btn-ghost">Nos services</a>
+      </div>
+      <div class="hero-rating" id="heroRating"></div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container about-grid">
+      <div>
+        <span class="eyebrow">L'agence</span>
+        <h2>Le sens du détail,<br/>le goût du juste.</h2>
+      </div>
+      <div class="about-content" id="aboutContent"></div>
+    </div>
+  </section>
+
+  <section id="services" class="section section-muted">
+    <div class="container">
+      <span class="eyebrow">Savoir-faire</span>
+      <h2 class="section-title">Un accompagnement complet,<br/>du concept à la livraison.</h2>
+      <div class="services-grid" id="servicesGrid"></div>
+    </div>
+  </section>
+
+  <section id="reviews" class="section section-dark">
+    <div class="container">
+      <span class="eyebrow light">Réputation</span>
+      <div class="reviews-head" id="reviewsHead"></div>
+      <div class="strengths" id="strengthsList"></div>
+      <div class="reviews-grid" id="reviewsGrid"></div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="container contact-grid">
+      <div>
+        <span class="eyebrow">Contact</span>
+        <h2>Parlons de<br/>votre projet.</h2>
+        <ul class="info" id="contactInfo"></ul>
+      </div>
+      <form class="contact-form" id="contactForm" novalidate>
+        <label>Nom complet<input required name="name" type="text" /></label>
+        <label>Téléphone<input required name="phone" type="tel" /></label>
+        <label>Email<input name="email" type="email" /></label>
+        <label>Votre projet<textarea required name="message" rows="4"></textarea></label>
+        <button type="submit" class="btn btn-primary">Envoyer la demande</button>
+        <p class="form-msg" id="formMsg" role="status"></p>
+      </form>
+    </div>
+    <div class="container map-wrap">
+      <iframe id="mapFrame" title="Localisation IMIDECO" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <div class="brand" id="footerBrand"></div>
+      <p id="footerTag"></p>
+    </div>
+    <p>© <span id="year"></span> <span id="footerName"></span>. Tous droits réservés.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
